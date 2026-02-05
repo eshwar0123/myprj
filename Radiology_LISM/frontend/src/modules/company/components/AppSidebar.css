@@ -1,0 +1,263 @@
+/* =========================
+   ROOT SIDEBAR
+========================= */
+.sidebar.custom-sidebar {
+  background: var(--cui-sidebar-bg) !important;
+}
+
+/* Prevent CoreUI overrides */
+.sidebar.custom-sidebar .sidebar-nav,
+.sidebar.custom-sidebar .sidebar-brand,
+.sidebar.custom-sidebar .sidebar-header,
+.sidebar.custom-sidebar .sidebar-footer {
+  background: transparent !important;
+}
+
+/* =========================
+   NAV LINK TEXT
+========================= */
+.sidebar.custom-sidebar .sidebar-nav .nav-link,
+.sidebar.custom-sidebar .sidebar-nav .nav-group-toggle {
+  color: var(--sidebar-text) !important;
+  font-weight: 700;
+
+  /* ✅ icon–text gap */
+  display: flex;
+  align-items: center;
+  gap: var(--sidebar-icon-gap, 10px) !important;
+}
+
+/* =========================
+   NAV GROUP (PARENT → CHILD SPACING)
+========================= */
+
+/* Space below parent group title */
+.sidebar.custom-sidebar .nav-group {
+  margin-bottom: 6px;
+}
+
+/* Space between group title and its children */
+.sidebar.custom-sidebar .nav-group-items {
+  margin-top: 6px;
+}
+
+/* INDENT child items (Page / Role / Questionnaire) */
+.sidebar.custom-sidebar .nav-group-items .nav-link {
+  padding-left: 48px !important;   /* 🔥 horizontal gap */
+  font-weight: 600;
+  font-size: calc(var(--sidebar-font-size) - 1px);
+  opacity: 0.9;
+}
+
+/* Vertical gap between child items */
+.sidebar.custom-sidebar .nav-group-items .nav-link + .nav-link {
+  margin-top: 4px;
+}
+
+/* Optional: subtle hover for child items */
+.sidebar.custom-sidebar .nav-group-items .nav-link:hover {
+  background: rgba(111, 66, 193, 0.08) !important;
+}
+
+/* =========================
+   ICON STYLE (CIcon / SVG)
+========================= */
+.sidebar.custom-sidebar .nav-icon,
+.sidebar.custom-sidebar .nav-link .nav-icon,
+.sidebar.custom-sidebar .nav-group-toggle .nav-icon,
+.sidebar.custom-sidebar svg {
+  color: var(--sidebar-icon) !important;
+  fill: currentColor !important;
+
+  width: var(--sidebar-icon-size, 18px) !important;
+  height: var(--sidebar-icon-size, 18px) !important;
+  flex-shrink: 0;
+}
+
+/* =========================
+   HOVER STATE
+========================= */
+.sidebar.custom-sidebar .sidebar-nav .nav-link:hover,
+.sidebar.custom-sidebar .sidebar-nav .nav-group-toggle:hover {
+  background: var(--sidebar-hover) !important;
+  color: var(--sidebar-text) !important;
+}
+
+/* =========================
+   ACTIVE STATE (FIXED)
+========================= */
+
+/* ✅ Child active: keep background */
+.sidebar.custom-sidebar .sidebar-nav .nav-link.active {
+  background: var(--sidebar-active) !important;
+  color: var(--sidebar-active-text) !important;
+  border-radius: 10px;
+}
+
+/* ✅ Child active icon */
+.sidebar.custom-sidebar .sidebar-nav .nav-link.active .nav-icon {
+  color: var(--sidebar-active-text) !important;
+}
+
+/* ✅ Parent group when open: NO background (only text/icon highlight) */
+.sidebar.custom-sidebar .nav-group.show > .nav-group-toggle {
+  background: transparent !important;               /* 🔥 key fix */
+  color: var(--sidebar-active-text) !important;
+}
+
+/* ✅ Parent icon highlight */
+.sidebar.custom-sidebar .nav-group.show > .nav-group-toggle .nav-icon {
+  color: var(--sidebar-active-text) !important;
+}
+
+/* =========================
+   SIDEBAR FONT CONTROL
+========================= */
+.sidebar.custom-sidebar .nav-link,
+.sidebar.custom-sidebar .nav-group-toggle {
+  font-family: var(--sidebar-font-family) !important;
+  font-size: var(--sidebar-font-size) !important;
+  font-weight: var(--sidebar-font-weight) !important;
+  letter-spacing: var(--sidebar-letter-spacing) !important;
+
+  display: flex;
+  align-items: center;
+  gap: var(--sidebar-icon-gap, 10px) !important;
+}
+
+/* =========================
+   BRAND FIX
+========================= */
+.sidebar-brand,
+.sidebar-brand a {
+  text-decoration: none !important;
+}
+
+.sidebar-brand a:hover {
+  text-decoration: none !important;
+}
+
+/* =========================================
+   SAFE DIVIDERS (DO NOT BREAK LAYOUT)
+========================================= */
+
+/* ✅ Right border divider for sidebar */
+/* ✅ Sidebar right border (works for both CoreUI class variants) */
+.sidebar.custom-sidebar,
+.c-sidebar.custom-sidebar,
+.sidebar.custom-sidebar.c-sidebar {
+  border-right: 1px solid rgba(15, 23, 42, 0.12) !important;
+  box-sizing: border-box !important;
+}
+
+
+
+
+/* ✅ Logo separator line (works in all CoreUI sidebar structures) */
+.sidebar.custom-sidebar .sidebar-header,
+.sidebar.custom-sidebar .sidebar-brand,
+.c-sidebar.custom-sidebar .sidebar-header,
+.c-sidebar.custom-sidebar .sidebar-brand {
+  position: relative;
+  padding-bottom: 6
+  
+  px;
+}
+
+/* draw line under logo */
+.sidebar.custom-sidebar .sidebar-header::after,
+.c-sidebar.custom-sidebar .sidebar-header::after,
+.c-sidebar.custom-sidebar .sidebar-brand::after {
+  content: "";
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  bottom: 0;
+ 
+  height: 1px;
+  background: rgba(15, 23, 42, 0.12);
+  pointer-events: none;
+}
+
+/* footer container */
+/* =============================
+ * SIDEBAR FOOTER LINKS
+ * ============================= */
+
+ .sidebar-footer-links {
+  background: var(--sidebar-footer-bg);
+  color: var(--sidebar-footer-text);
+}
+
+.sb-foot-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  color: var(--sidebar-footer-text);
+  font-size: var(--sidebar-footer-font-size);
+  font-weight: var(--sidebar-footer-font-weight);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sb-foot-ico {
+  color: var(--sidebar-footer-icon);
+  font-size: 16px;
+}
+
+/* hover */
+.sb-foot-link:hover {
+  background: var(--sidebar-footer-hover-bg);
+  color: var(--sidebar-footer-hover-text);
+}
+
+.sb-foot-link:hover .sb-foot-ico {
+  color: var(--sidebar-footer-hover-text);
+}
+
+/* active */
+.sb-foot-link.active {
+  background: var(--sidebar-footer-active-bg);
+  color: var(--sidebar-footer-active-text);
+}
+
+.sb-foot-link.active .sb-foot-ico {
+  color: var(--sidebar-footer-active-text);
+}
+
+/* version */
+.sb-foot-version {
+  margin-top: 10px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* ===== Long role name marquee in sidebar ===== */
+.nav-role-marquee {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  max-width: 155px;          /* ✅ adjust based on your sidebar width */
+}
+
+/* the moving text */
+.nav-role-marquee > span {
+  display: inline-block;
+  padding-right: 30px;
+  animation: roleMarquee 14s linear infinite;
+}
+
+/* pause on hover */
+.nav-role-marquee:hover > span {
+  animation-play-state: paused;
+}
+
+@keyframes roleMarquee {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(-35%); }  /* slide left */
+  100% { transform: translateX(5%); }     /* come back */
+}
+

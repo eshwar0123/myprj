@@ -1,0 +1,32 @@
+.app-hdrdd .dropdown-menu {
+  background: var(--hdrdd-menu-bg) !important;
+  color: var(--hdrdd-menu-text) !important;
+  border: 1px solid rgba(15, 23, 42, 0.10);
+}
+
+.app-hdrdd .dropdown-item {
+  color: var(--hdrdd-menu-text) !important;
+}
+
+.app-hdrdd .dropdown-item:hover {
+  background: var(--hdrdd-menu-hover-bg) !important;
+}
+
+.app-hdrdd .dropdown-header {
+  background: var(--hdrdd-menu-header-bg) !important;
+  color: var(--hdrdd-menu-header-text) !important;
+}
+
+.app-hdrdd svg {
+  color: var(--hdrdd-icon) !important;
+}
+
+.app-hdrdd button:hover svg {
+  color: var(--hdrdd-icon-hover) !important;
+}
+
+.app-hdrdd .badge {
+  background: var(--hdrdd-badge-bg) !important;
+  color: var(--hdrdd-badge-text) !important;
+}
+

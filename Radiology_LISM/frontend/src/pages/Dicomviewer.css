@@ -1,0 +1,10 @@
+/* App.css or index.css */
+.papaya-viewer {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* Fix for Papaya toolbar sometimes disappearing behind black background */
+.papaya-toolbar {
+  z-index: 10 !important;
+}

@@ -1,0 +1,119 @@
+/* AppSidebar.css */
+
+/* Force sidebar root bg */
+.sidebar.custom-sidebar {
+  background: var(--cui-sidebar-bg) !important;
+}
+
+/* Some CoreUI versions apply bg here */
+.sidebar.custom-sidebar .sidebar-nav,
+.sidebar.custom-sidebar .sidebar-brand,
+.sidebar.custom-sidebar .sidebar-header,
+.sidebar.custom-sidebar .sidebar-footer {
+  background: transparent !important;
+}
+
+/* Nav link text */
+.sidebar.custom-sidebar .sidebar-nav .nav-link {
+  color: var(--sidebar-text) !important;
+  font-weight: var(--sidebar-font-weight) !important;
+  font-size: var(--sidebar-font-size) !important;
+  font-family: var(--sidebar-font-family) !important;
+  letter-spacing: var(--sidebar-letter-spacing) !important;
+}
+.sidebar.custom-sidebar .sidebar-nav .nav-group-items .nav-link {
+  font-weight: var(--sidebar-font-weight) !important;
+  font-size: var(--sidebar-font-size) !important;
+  font-family: var(--sidebar-font-family) !important;
+  letter-spacing: var(--sidebar-letter-spacing) !important;
+}
+
+
+/* Icons */
+.sidebar.custom-sidebar .sidebar-nav .nav-icon {
+  color: var(--sidebar-icon) !important;
+}
+
+/* Hover */
+.sidebar.custom-sidebar .sidebar-nav .nav-link:hover {
+  background: var(--sidebar-hover) !important;
+  color: var(--sidebar-text) !important;
+}
+
+/* Active */
+.sidebar.custom-sidebar .sidebar-nav .nav-link.active {
+  background: var(--sidebar-active) !important;
+  color: var(--sidebar-active-text) !important;
+}
+
+/* Active icon */
+.sidebar.custom-sidebar .sidebar-nav .nav-link.active .nav-icon {
+  color: var(--sidebar-active-text) !important;
+}
+
+
+/* ===============================
+   RIGHT BORDER FOR SIDEBAR
+=============================== */
+
+.custom-sidebar {
+  width: 255px !important;          /* 👈 change to 280 / 300 / 320 */
+  border-right: 1px solid var(--sidebar-right-border) !important;
+}
+
+/* When sidebar is collapsed */
+.custom-sidebar.sidebar-narrow {
+  border-right: 1px solid var(--sidebar-right-border) !important;
+}
+
+
+/* footer links area */
+.sidebar-footer-links {
+  margin-top: auto;
+}
+
+/* footer link */
+.sb-foot-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+
+  color: var(--sidebar-footer-text);
+  font-family: var(--sidebar-footer-font-family);
+  font-size: var(--sidebar-footer-font-size);
+  font-weight: var(--sidebar-footer-font-weight);
+  letter-spacing: var(--sidebar-footer-letter-spacing);
+
+  opacity: 0.9;
+}
+
+
+.sb-foot-link:hover {
+  background: var(--sidebar-hover);
+  color: var(--sidebar-active-text);
+}
+
+.sb-foot-link.active {
+  background: var(--sidebar-active);
+  color: var(--sidebar-active-text);
+  font-weight: 600;
+}
+
+/* footer icons */
+.sb-foot-ico {
+  color: var(--sidebar-icon);
+}
+
+/* version */
+.sb-foot-version {
+  margin-top: 8px;
+  padding: 6px 10px 2px;
+  font-size: 12px;
+  opacity: 0.85;
+  color: var(--sidebar-footer-text);
+}
+
+
